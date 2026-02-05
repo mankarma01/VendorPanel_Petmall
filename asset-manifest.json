@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/static/css/main.3dff66ff.css",
+    "main.js": "/static/js/main.60f63ac8.js",
+    "reactPlayerYouTube.js": "/static/js/reactPlayerYouTube.d9679171.chunk.js",
+    "reactPlayerSoundCloud.js": "/static/js/reactPlayerSoundCloud.82e2c4d2.chunk.js",
+    "reactPlayerVimeo.js": "/static/js/reactPlayerVimeo.40f4aa0a.chunk.js",
+    "reactPlayerMux.js": "/static/js/reactPlayerMux.fe8cd858.chunk.js",
+    "reactPlayerFacebook.js": "/static/js/reactPlayerFacebook.15ebaf18.chunk.js",
+    "reactPlayerStreamable.js": "/static/js/reactPlayerStreamable.fbde48af.chunk.js",
+    "reactPlayerWistia.js": "/static/js/reactPlayerWistia.373f2975.chunk.js",
+    "reactPlayerTwitch.js": "/static/js/reactPlayerTwitch.103e4482.chunk.js",
+    "reactPlayerDailyMotion.js": "/static/js/reactPlayerDailyMotion.341a9e2d.chunk.js",
+    "reactPlayerMixcloud.js": "/static/js/reactPlayerMixcloud.a783143c.chunk.js",
+    "reactPlayerVidyard.js": "/static/js/reactPlayerVidyard.6c9b0046.chunk.js",
+    "reactPlayerKaltura.js": "/static/js/reactPlayerKaltura.b8095fa4.chunk.js",
+    "reactPlayerFilePlayer.js": "/static/js/reactPlayerFilePlayer.2d7e2dc3.chunk.js",
+    "reactPlayerPreview.js": "/static/js/reactPlayerPreview.1d440317.chunk.js",
+    "static/js/453.bbd46381.chunk.js": "/static/js/453.bbd46381.chunk.js",
+    "index.html": "/index.html",
+    "main.3dff66ff.css.map": "/static/css/main.3dff66ff.css.map",
+    "main.60f63ac8.js.map": "/static/js/main.60f63ac8.js.map",
+    "reactPlayerYouTube.d9679171.chunk.js.map": "/static/js/reactPlayerYouTube.d9679171.chunk.js.map",
+    "reactPlayerSoundCloud.82e2c4d2.chunk.js.map": "/static/js/reactPlayerSoundCloud.82e2c4d2.chunk.js.map",
+    "reactPlayerVimeo.40f4aa0a.chunk.js.map": "/static/js/reactPlayerVimeo.40f4aa0a.chunk.js.map",
+    "reactPlayerMux.fe8cd858.chunk.js.map": "/static/js/reactPlayerMux.fe8cd858.chunk.js.map",
+    "reactPlayerFacebook.15ebaf18.chunk.js.map": "/static/js/reactPlayerFacebook.15ebaf18.chunk.js.map",
+    "reactPlayerStreamable.fbde48af.chunk.js.map": "/static/js/reactPlayerStreamable.fbde48af.chunk.js.map",
+    "reactPlayerWistia.373f2975.chunk.js.map": "/static/js/reactPlayerWistia.373f2975.chunk.js.map",
+    "reactPlayerTwitch.103e4482.chunk.js.map": "/static/js/reactPlayerTwitch.103e4482.chunk.js.map",
+    "reactPlayerDailyMotion.341a9e2d.chunk.js.map": "/static/js/reactPlayerDailyMotion.341a9e2d.chunk.js.map",
+    "reactPlayerMixcloud.a783143c.chunk.js.map": "/static/js/reactPlayerMixcloud.a783143c.chunk.js.map",
+    "reactPlayerVidyard.6c9b0046.chunk.js.map": "/static/js/reactPlayerVidyard.6c9b0046.chunk.js.map",
+    "reactPlayerKaltura.b8095fa4.chunk.js.map": "/static/js/reactPlayerKaltura.b8095fa4.chunk.js.map",
+    "reactPlayerFilePlayer.2d7e2dc3.chunk.js.map": "/static/js/reactPlayerFilePlayer.2d7e2dc3.chunk.js.map",
+    "reactPlayerPreview.1d440317.chunk.js.map": "/static/js/reactPlayerPreview.1d440317.chunk.js.map",
+    "453.bbd46381.chunk.js.map": "/static/js/453.bbd46381.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3dff66ff.css",
+    "static/js/main.60f63ac8.js"
+  ]
+}
